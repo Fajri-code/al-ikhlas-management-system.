@@ -119,7 +119,7 @@
                     required
                     autofocus
                     class="w-full px-3.5 py-2.5 bg-white text-stone-800 border border-stone-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-700/30 focus:border-emerald-700"
-                    placeholder="admin@alikhlas.com"
+                    placeholder="Masukkan email pengurus"
                 >
             </div>
 
